@@ -1,1 +1,1 @@
-Welcome to the legobuildersworkshop wiki!
+Welcome to the LEGO Builders Workshop wiki!
