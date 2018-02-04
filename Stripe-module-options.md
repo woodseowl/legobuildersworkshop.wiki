@@ -1,11 +1,11 @@
-There are two existing modules that appear useful:
+There are three existing modules that appear useful:
 
 ## Stripe
 https://www.drupal.org/project/stripe
 
 "The idea is to keep this module simple providing the common Drupal elements that can be used by other contrib modules."
 
-Actively maintained.
+Actively maintained. Uses Stripe Elements.
 
 ## Stripe Checkout
 https://www.drupal.org/project/stripe_checkout
