@@ -1,7 +1,7 @@
 
 
 New context
-Build vs buy
+Build vs buy (Stripe module vs custom)
 Agile and late decisions
 MVP
 Customer value
