@@ -25,4 +25,7 @@ Once I was delivering Stripe charges successfully, I reassessed this requirement
 #### Use AJAX to validate the form inputs
 The solution as delivered is made of two functional elements: a "donation_amount" field and the Stripe Checkout button(s). The Stripe Checkout provides client and server-side validation for all of the fields collected and delivered to Stripe other than donation_amount. The donation_amount field is provided as a 'number' field and comes out-of-the-box with client-side formatting limits and server-side validation. The remaining surface area for validation via AJAX was very minimal. Considering value for effort, I think that the intent from a customer-value perspective was largely met.
 
-Admittedly, the true customer value in this exercise is the demonstration of skills and I traded one (value stream analysis) for another (JavaScript integration). Also, I still see a gap in what I delivered when it comes to security and reasonability. There is little in the code preventing
+Admittedly, the true customer value in this exercise is the demonstration of skills and I traded one (value stream analysis) for another (JavaScript integration). Also, I still see a gap in what I delivered when it comes to security, though the baseline form management helps.
+
+## Conclusion
+Any project has more to be done. I'm looking forward to discussing details in any aspect of this work.
